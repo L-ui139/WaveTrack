@@ -1,0 +1,1 @@
+python tracking/train.py --script cadtrack --config cadtrack --save_dir /clzs_test022/lj/CADTrack-main/output --mode single --nproc_per_node 1 --use_wandb 0
