@@ -1,6 +1,6 @@
-# WaveTrack: Wave-based Dynamic Coupling for RGBT Tracking
+# WaveTrack: Wave-inspired Dynamic Coupling for RGBT Tracking
 
-Implementation of the paper [WaveTrack: Wave-based Dynamic Coupling for RGBT Tracking]
+Implementation of the paper [WaveTrack: Wave-inspired Dynamic Coupling for RGBT Tracking]
 
 ## Environment Installation
 ```
