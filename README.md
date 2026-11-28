@@ -62,9 +62,10 @@ bash test.sh
 
 ### Results on LasHeR Testing Set
 
-| Model | Backbone | Pretraining | Precision | NormPrec | Success |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| WaveTrack | ViT-Base | DropMAE | 78.0 | 73.3 | 61.8 |
+| Model | Backbone | Pretraining | Precision | NormPrec | Success | Checkpoint |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| WaveTrack | ViT-Base | DropMAE | 78.0 | 73.3 | 61.8 | [Baidu Disk](https://pan.baidu.com/s/1VT70g7BgVV-LrV6gNnJj2w), code: sskw |
+
 
 ## Acknowledgments
 Our project is developed upon [OSTrack](https://github.com/botaoye/OSTrack). Thanks for their contributions which help us to quickly implement our ideas.
